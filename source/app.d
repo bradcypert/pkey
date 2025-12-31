@@ -29,7 +29,7 @@ void main()
         {
             switch (choice)
             {
-                case "1":
+            case "1":
                 {
                     auto name = prompt("Vault name: ");
                     auto pw1 = readPassword("Master password: ");
@@ -42,7 +42,7 @@ void main()
                     break;
                 }
 
-                case "2":
+            case "2":
                 {
                     auto name = prompt("Vault name: ");
                     auto pw = readPassword("Master password: ");
@@ -52,15 +52,12 @@ void main()
                     break;
                 }
 
-                case "3":
+            case "3":
                 {
                     enforce(signedIn, "Not signed in");
 
-                    auto record = PasswordRecord(
-                        prompt("Record name: "),
-                        prompt("Username: "),
-                        readPassword("Password: ")
-                    );
+                    auto record = PasswordRecord(prompt("Record name: "),
+                            prompt("Username: "), readPassword("Password: "));
 
                     current.records ~= record;
 
@@ -70,7 +67,7 @@ void main()
                     break;
                 }
 
-                case "4":
+            case "4":
                 {
                     enforce(signedIn, "Not signed in");
 
@@ -93,11 +90,11 @@ void main()
                     break;
                 }
 
-                case "q":
-                    return;
+            case "q":
+                return;
 
-                default:
-                    writeln("Invalid option.");
+            default:
+                writeln("Invalid option.");
             }
         }
         catch (Exception e)

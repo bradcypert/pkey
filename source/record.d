@@ -11,8 +11,8 @@ struct PasswordRecord
     string password;
 }
 
-
-string serializeRecords(PasswordRecord[] records) {
+string serializeRecords(PasswordRecord[] records)
+{
     JSONValue root;
     root = records.map!(r => JSONValue([
         "name": JSONValue(r.name),
@@ -23,16 +23,13 @@ string serializeRecords(PasswordRecord[] records) {
     return root.toString();
 }
 
-PasswordRecord[] deserializeRecords(string data) {
+PasswordRecord[] deserializeRecords(string data)
+{
     auto parsed = parseJSON(data);
     PasswordRecord[] records;
     foreach (item; parsed.array)
     {
-        records ~= PasswordRecord(
-            item["name"].str,
-            item["username"].str,
-            item["password"].str,
-        );
+        records ~= PasswordRecord(item["name"].str, item["username"].str, item["password"].str,);
     }
 
     return records;

@@ -4,12 +4,14 @@ import std.stdio;
 import std.string;
 import core.sys.posix.termios;
 
-string prompt(string msg) {
+string prompt(string msg)
+{
     write(msg);
     return readln().strip();
 }
 
-string readPassword(string prompt) {
+string readPassword(string prompt)
+{
     write(prompt);
 
     termios oldt, newt;
