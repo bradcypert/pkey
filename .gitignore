@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/pkey
+pkey.so
+pkey.dylib
+pkey.dll
+pkey.a
+pkey.lib
+pkey-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
+*.pkvault

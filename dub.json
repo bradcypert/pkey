@@ -1,0 +1,11 @@
+{
+	"authors": [
+		"Brad Cypert"
+	],
+	"copyright": "Copyright © 2025, Brad Cypert",
+	"dependencies": {},
+	"description": "Tiny, localfirst, password manager.",
+	"license": "MIT",
+	"name": "pkey",
+	"lflags": ["-lsodium"]
+}
